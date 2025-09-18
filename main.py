@@ -72,7 +72,7 @@ def showExpired():
         csvreader = csv.reader(activities)
         
         for idx, i in enumerate(csvreader):
-            print(f"{idx}-" + "|".join(i))
+            print(f"{idx}-" + "|".join(i),"❌")
 
 
 
@@ -99,7 +99,7 @@ def showDone():
         csvreader = csv.reader(done)
     
         for idx, i in enumerate(csvreader):
-            print(f"{idx}-"+" | ".join(i))
+            print(f"{idx}-"+" | ".join(i),"✅")
 
 cleanup()
 
