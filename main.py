@@ -1,5 +1,24 @@
 import csv
 import datetime
+import os
+
+print(r"""
+ /\_/\  
+( o.o ) 
+ > ^ <
+""")
+
+if not os.path.exists("activities.csv"):
+    with open("activities.csv",'w',encoding='utf-8',newline='') as f:
+        pass
+
+if not os.path.exists("done.csv"):
+    with open("done.csv",'w',encoding='utf-8',newline='') as f:
+        pass
+
+if not os.path.exists("expired.csv"):
+    with open("expired.csv",'w',encoding='utf-8',newline='') as f:
+        pass
 
 
 def addWork():
@@ -21,6 +40,7 @@ def addWork():
 
 
 def showActivities():
+    
 
     with open("activities.csv",'r',encoding='utf-8',newline='') as activities:
         csvreader = csv.reader(activities)
